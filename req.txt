@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain-core
+langchain-openai
+langchain-community
+langchain-mcp-adapters
+python-dotenv
+aiosqlite
+requests
+
